@@ -1,0 +1,24 @@
+# Dependencies
+node_modules/
+
+# TypeScript build output
+dist/
+*.tsbuildinfo
+
+# Environment variables and sensitive data
+.env
+.env.*
+!.env.example
+
+# Playwright generated files
+/test-results/
+/playwright-report/
+/blob-report/
+/playwright/.cache/
+/playwright/.auth/
+
+# Temporary files
+tempCodeRunnerFile.ts
+
+# Log files
+*.log
